@@ -58,7 +58,7 @@ jobs:
   - task: ManualValidation@1
     inputs:
       notifyUsers: |
-        avinash.miet2008@gmail.com
+        bhupendra22skp@gmail.com
       instructions: |
         Terraform plan successful.
         Please approve to allow PR merge into main.
